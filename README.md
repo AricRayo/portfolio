@@ -1,8 +1,8 @@
-# Aric Raiyo | Websites, Client Portals, Dashboards & Web3 Interfaces
+# Aric Rayo | Websites, Client Portals, Dashboards & Web3 Interfaces
 
 Personal portfolio showcasing live, deployed projects: client portals, dashboards, Web3 interfaces, and storefronts, built with React, TypeScript, and Tailwind CSS.
 
-🔗 **Live site:** https://raiyo395.github.io/portfolio/
+🔗 **Live site:** https://aricrayo.github.io/portfolio/
 
 ## About
 
@@ -12,7 +12,7 @@ I lean on tools like Supabase, Firebase, and Vercel so I can focus on the produc
 
 ## Featured Projects
 
-### Client Portal — *Flagship, Full-stack*
+### Client Portal — *Main project, Full-stack*
 One place for freelancers and their clients. Admins create projects and milestones. Clients log in, track progress, approve milestones or request changes, and download files.
 
 Built with React, TypeScript, Tailwind, Vite, React Router, Vitest, and Supabase (Auth, Postgres, Storage, Row Level Security). Includes role-based access, decision history, and private file storage.
@@ -20,7 +20,7 @@ Built with React, TypeScript, Tailwind, Vite, React Router, Vitest, and Supabase
 Hit **Try as Admin** or **Try as Client** on the login page, no sign-up needed. The demo runs on fake data and resets every night, so please don't upload real documents.
 
 **Live demo:** https://client-portal-seven-indol.vercel.app/  
-**Source:** https://github.com/raiyo395/client-portal
+**Source:** https://github.com/AricRayo/client-portal
 
 ### Nexus — *Web3*
 A wallet dashboard that shows every step of a transaction (pending, confirmed, rejected) so users never have to guess what happened. Runs on Sepolia testnet, so no real money is involved.
@@ -28,11 +28,13 @@ A wallet dashboard that shows every step of a transaction (pending, confirmed, r
 Built with React, TypeScript, wagmi, viem, Tailwind, and Vite. Handles account and network changes and multiple wallet providers.
 
 **Live demo:** https://nexus-chwr.vercel.app/  
-**Source:** https://github.com/raiyo395/nexus
+**Source:** https://github.com/AricRayo/nexus
 
-### Older Experiments
-- **Vantik Storefront:** dark-themed demo store with a live cart and localStorage  
-- **Lumière Skincare:** early storefront with cart and order summary logic in plain JavaScript
+### Earlier Work
+Two storefronts I built in plain JavaScript before moving to React and TypeScript.
+
+- **[Vantik Storefront](https://aricrayo.github.io/vantic/):** dark demo store with a live cart that remembers what you added (Tailwind, JavaScript, localStorage)
+- **[Lumière Skincare](https://aricrayo.github.io/lumierestore/):** demo store with cart and order summary logic, no real payments (HTML, CSS, JavaScript)
 
 ## Tech Stack
 
@@ -61,12 +63,12 @@ I reply within 24 hours. Work starts once the first payment is in, and you can p
 
 ## Contact
 
-📧 [aricraiyovext@gmail.com](mailto:aricraiyovext@gmail.com)  
-💬 Telegram: [@AricRaiyo](https://t.me/AricRaiyo)  
-🐦 X: [@aricraiyo395](https://x.com/AricRaiyo)  
-💼 LinkedIn: [Aric Raiyo](https://www.linkedin.com/in/aric-raiyo-a7491b437/)  
-💻 GitHub: [@raiyo395](https://github.com/raiyo395)
+📧 [aricrayovext@gmail.com](mailto:aricrayovext@gmail.com)  
+💬 Telegram: [@AricRayo](https://t.me/AricRayo)  
+🐦 X: [@AricRayo](https://x.com/AricRayo)  
+💼 LinkedIn: [Aric Rayo](https://www.linkedin.com/in/aric-rayo-a7491b437/)  
+💻 GitHub: [@AricRayo](https://github.com/AricRayo)
 
 ---
 
-© 2026 Aric Raiyo
+© 2026 Aric Rayo
